@@ -1,5 +1,5 @@
 {
-  "title": "Cheip OS (QEMU aarch64)",
+  "title": "Cheip OS + Waydroid (QEMU aarch64)",
   "icon": "",
   "machine": 0,
   "cpu": 0,
@@ -31,6 +31,6 @@
   "qemu": "-device virtio-gpu-pci -device virtio-tablet-pci -device virtio-keyboard-pci",
   "arch": "ARM64",
   "author": "sama01coreplay-ops",
-  "desc": "Cheip OS 0.6.40 aarch64 em QEMU (postmarketOS qemu-aarch64). Boot UEFI; senha do usuario cheip: 147147.",
+  "desc": "Cheip OS 0.6.40 aarch64 em QEMU com Waydroid inicializado. Login sem senha (vazio).",
   "versioncode": 157
 }

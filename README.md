@@ -5,7 +5,7 @@ Codespaces:
 
 | Alvo | Base | Shell Cheip | Estado |
 |---|---|---|---|
-| `qemu-aarch64` | postmarketOS `qemu-aarch64` | oficial 0.6.40 aarch64 (repo OTA) | boota no QEMU e mostra a tela de boas-vindas |
+| `qemu-aarch64` | postmarketOS `qemu-aarch64` | oficial 0.6.40 aarch64 (repo OTA) | boota, mostra a tela de boas-vindas e tem o Waydroid inicializado |
 | `qemu-armv7` | Alpine armv7 + kernel próprio | oficial 0.6.40 armv7 (repo OTA) | boota, SSH e a interface aparece ao reiniciar a sessão |
 | `qemu-amd64` | postmarketOS `qemu-amd64` | compilada do fork (0.6.42) | boota no QEMU e mostra a tela de boas-vindas |
 
@@ -23,7 +23,7 @@ zstd -d cheip-qemu-aarch64.img.zst
 O `run.sh` abre um servidor VNC local (`:0`, `:1` ou `:2` conforme o alvo),
 então a tela pode ser vista com qualquer cliente VNC ou noVNC. O console
 serial vai para `serial*.log` e o SSH fica em `127.0.0.1:2222` (aarch64),
-`2223` (armv7) ou `2224` (amd64), usuário `cheip`, senha `147147`.
+`2223` (armv7) ou `2224` (amd64), usuário `cheip` (senha vazia nas imagens aarch64/armv7).
 
 ## No Vectras VM
 
