@@ -25,6 +25,20 @@ então a tela pode ser vista com qualquer cliente VNC ou noVNC. O console
 serial vai para `serial*.log` e o SSH fica em `127.0.0.1:2222` (aarch64),
 `2223` (armv7) ou `2224` (amd64), usuário `cheip`, senha `147147`.
 
+## No Vectras VM
+
+Os pacotes `.cvbi` (formato de ROM do Vectras VM) das imagens aarch64 e armv7
+estão em `tools/`: importe pelo Vectras (ROM Store > importar `.cvbi`). O
+gerador é `tools/make-cvbi.py`, com a config de cada VM em
+`tools/cvbi-aarch64.json` e `tools/cvbi-armv7.json`.
+
+```sh
+cd tools
+python3 make-cvbi.py cvbi-aarch64.json CheipOS-aarch64.cvbi cheip-qemu-aarch64.img
+python3 make-cvbi.py cvbi-armv7.json CheipOS-armv7.cvbi \
+    cheip-qemu-armv7.img zImage initramfs-cheip-armv7
+```
+
 ## O que o Cheip OS é
 
 Cheip OS é uma interface de telefone construída sobre postmarketOS:
