@@ -1,0 +1,19 @@
+[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01HBdsDxe: loading Boot0001 "UEFI Misc Device" from PciRoot(0x0)/Pci(0x5,0x0)
+BdsDxe: starting Boot0001 "UEFI Misc Device" from PciRoot(0x0)/Pci(0x5,0x0)
+[    5.806065] udevd[124]: ctx=0x7f6cc271f940 path=/lib/modules/7.3.10/kernel/drivers/cdrom/cdrom.ko.zst error=No such file or directory
+[    5.951012] udevd[122]: ctx=0x7f6cc271f940 path=/lib/modules/7.3.10/kernel/drivers/char/tpm/tpm_tis_core.ko.zst error=No such file or directory
+[    5.951605] udevd[121]: ctx=0x7f6cc271f940 path=/lib/modules/7.3.10/kernel/drivers/char/tpm/tpm_tis_core.ko.zst error=No such file or directory
+[    5.952521] udevd[126]: ctx=0x7f6cc271f940 path=/lib/modules/7.3.10/kernel/drivers/char/tpm/tpm_tis_core.ko.zst error=No such file or directory
+[    5.958093] udevd[125]: ctx=0x7f6cc271f940 path=/lib/modules/7.3.10/kernel/drivers/char/tpm/tpm_tis_core.ko.zst error=No such file or directory
+[    6.005642] udevd[127]: ctx=0x7f6cc271f940 path=/lib/modules/7.3.10/kernel/lib/crypto/gf128mul.ko.zst error=No such file or directory
+[    6.006719] udevd[124]: ctx=0x7f6cc271f940 path=/lib/modules/7.3.10/kernel/lib/crypto/gf128mul.ko.zst error=No such file or directory
+[    6.007550] udevd[115]: ctx=0x7f6cc271f940 path=/lib/modules/7.3.10/kernel/lib/crypto/gf128mul.ko.zst error=No such file or directory
+[    6.016286] udevd[125]: ctx=0x7f6cc271f940 path=/lib/modules/7.3.10/kernel/lib/crypto/gf128mul.ko.zst error=No such file or directory
+ * Starting Cheip OS shell ... [ ok ]
+ * Starting the USB link ... [ ok ]
+ * Starting sshd ... [ ok ]
+ * Starting local ... [ ok ]
+
+Welcome to Nura! 
+Kernel 7.3.10 on an x86_64 (/dev/ttyS0)
+[9;5]cheip-qemu login: 

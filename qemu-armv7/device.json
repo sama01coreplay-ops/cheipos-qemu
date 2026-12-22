@@ -1,0 +1,27 @@
+{
+  "name": "QEMU armv7 (máquina virtual)",
+  "codename": "qemu-armv7",
+  "arch": "armv7",
+  "status": "port",
+  "maintainer": "sama01coreplay-ops",
+  "tested": "0.6.40",
+  "works": [
+    "display",
+    "network",
+    "ssh",
+    "serial",
+    "usb"
+  ],
+  "missing": [
+    "touch (testado só como ponteiro)",
+    "gpu acelerada",
+    "audio",
+    "modem",
+    "camera",
+    "wifi",
+    "bluetooth",
+    "suspend",
+    "battery"
+  ],
+  "install": "qemu"
+}
