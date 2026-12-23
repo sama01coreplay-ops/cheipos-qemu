@@ -31,6 +31,6 @@
   "qemu": "-device virtio-gpu-pci -kernel OhnoIjustrealizeditsmidnightandIstillhavetodothis/zImage -initrd OhnoIjustrealizeditsmidnightandIstillhavetodothis/initramfs-cheip-armv7 -append \"root=/dev/vda rw rootwait console=ttyAMA0\" -device virtio-tablet-pci -device virtio-keyboard-pci",
   "arch": "ARM64",
   "author": "sama01coreplay-ops",
-  "desc": "Cheip OS 0.6.40 armv7 em QEMU arm virt (kernel proprio, renderer software). Usuario root/cheip com senha 147147.",
+  "desc": "Cheip OS 0.6.40 armv7 em QEMU arm virt (kernel proprio, renderer software). Login sem senha (vazio).",
   "versioncode": 157
 }

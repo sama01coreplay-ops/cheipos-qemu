@@ -52,4 +52,4 @@ Precisa de `qemu-system-aarch64` e do firmware `AAVMF`
 (`apt install qemu-efi-aarch64` no Ubuntu; no Alpine
 `qemu-system-aarch64 qemu-hw-display-virtio-gpu-pci`).
 A tela sai por VNC em `:0` (`-vnc :0`), o console no terminal e o SSH em
-`127.0.0.1:2222` (usuário `cheip`, senha `147147`).
+`127.0.0.1:2222` (usuário `cheip`, senha vazia (login sem senha)).
